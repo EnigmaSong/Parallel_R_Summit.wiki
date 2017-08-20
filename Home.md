@@ -30,3 +30,9 @@ Here is a simple R benchmark to compare two system. (add later)
 2. Set .bash_profile (option)
 * Here is a sample .bash_profile file. (add later)
 
+## Reference
+
+1. CSU HPC: https://www.acns.colostate.edu/hpc/
+2. CU HPC: https://www.rc.colorado.edu/resources/compute/summit
+3. Parallel R - Thomas Hauser, RMACC 2017 HPC symposium, Boulder, CO.
+4. Research Computing Center, U. of Chicago - https://rcc.uchicago.edu/docs/software/environments/R/index.html#rmpi
