@@ -28,7 +28,16 @@ Here is a simple R benchmark to compare two system. (add later)
 * Follow the instruction in https://www.acns.colostate.edu/hpc/summit-get-started/
 
 2. Set .bash_profile (option)
+* Set R library Path
+* Set 
 * Here is a sample .bash_profile file. (add later)
+
+
+
+
+
+## Run R in Parallel
+
 
 ## Reference
 
