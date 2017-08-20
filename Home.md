@@ -5,10 +5,28 @@ This is the summary page for people in CSU Statistics how to do parallel R compu
 
 The Summit High-Performance Computing (HPC) system was established under NSF MRI Award #1532235 to both CSU and CU.
 
-### Setting
+### Comparison to CSU Cray
+
+|Items| CSU Cray | Summit |
+|:-----|----------|--------|
+|Year| 2011 | 2017 | 
+|Nodes| 4 interactive | 380 "Haswell" | 
+|     | 80 batch | 10 GPU          |
+|     | (56 for CSU) | 5 "Hi-mem" 
+|     |  | etc.  |
+| CPU nodes | batch | "Haswell" |
+| Cores | 32/node | 24/node |
+| RAM |32 GB/node | 128 GB/node |
+| | ? |200 GB SATA SSD/node|
+| GPU nodes | no | yes |
+
+Here is a simple R benchmark to compare two system. (add later)
+
+## Setting
 
 1. Get Summit account.
 * Follow the instruction in https://www.acns.colostate.edu/hpc/summit-get-started/
 
 2. Set .bash_profile (option)
-* Here is a sample .bash_profile file.
+* Here is a sample .bash_profile file. (add later)
+
