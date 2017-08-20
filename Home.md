@@ -1,4 +1,4 @@
-This is the summary page for CSU researchers how to do parallel R computing on Summit.
+This is the summary page for people in CSU Statistics how to do parallel R computing on Summit.
 
 
 ## What is Summit?
