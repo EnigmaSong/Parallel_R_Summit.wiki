@@ -1,0 +1,78 @@
+Here is a simple example to calculate the value $\pi$ via MonteCarlo simulations.
+
+All of the following codes are from the reference. We will use 10 cores total in two nodes, that is 5 cores per node.
+
+## Set sinteractive
+
+Use [this file]() and run 
+
+    bash sinteractive.sh
+
+or run
+
+    sinteractive --partition=shas --qos=normal --ntasks=10 --nodes=2
+
+## Serial Run
+
+Here is a standard serial version of code.
+
+    [yssong@colostate.edu@shas0150 serial]$ ml R
+    [yssong@colostate.edu@shas0150 serial]$ Rscript pi_serial.R 
+    pi estimate =  3.141961 
+    relative error =  0.0001173884 
+    total time =  9.755565 
+
+## Parallel Run
+
+    [yssong@colostate.edu@shas0150 parallel]$ Rscript pi_parallel.R 
+    running parallel version with n.pts =  1e+07  and ncores =  10  ( 1e+06  pts per core) 
+    pi estimate =  3.14163 
+    relative error =  1.201506e-05 
+    total time =  2.662582 
+
+## pbdMPI
+
+We first need to load openmpi module
+
+    [yssong@colostate.edu@shas0150 pbdMPI]$ ml openmpi
+
+, then run the following code:
+
+    [yssong@colostate.edu@shas0150 pbdMPI]$ mpirun -n 10 Rscript pi_mw_pbdSapply.R 
+    Loading required package: methods
+    Loading required package: methods
+    Loading required package: methods
+    Loading required package: methods
+    Loading required package: methods
+    Loading required package: methods
+    Loading required package: methods
+    Loading required package: methods
+    Loading required package: methods
+    Loading required package: methods
+    Loading required package: rlecuyer
+    Loading required package: rlecuyer
+    Loading required package: rlecuyer
+    Loading required package: rlecuyer
+    Loading required package: rlecuyer
+    Loading required package: rlecuyer
+    Loading required package: rlecuyer
+    Loading required package: rlecuyer
+    Loading required package: rlecuyer
+    Loading required package: rlecuyer
+    COMM.RANK = 0
+    running parallel version with n.pts =  1e+07  and ncores =  10  ( 1e+06  pts per core) 
+    Pi approximation =  3.141956 n  relative error =  0.0001155294 
+    total time =  0.5287371 
+
+## Summary
+
+Feel the power of parallel computing, and how powerful MPI is.
+
+| Type | Running Time (Sec) |
+|------|-------------:|
+| Serial | 9.76   |
+| Parallel | 2.66  |
+| pbdMPI | 0.53  |
+
+## Reference
+1. Parallel R - Thomas Hauser, RMACC 2017 HPC symposium, Boulder, CO.
