@@ -14,7 +14,7 @@ or run
 
 ## Serial Run
 
-Here is a standard serial version of code.
+[Here](../blob/master/example/pi/pi_serial.R) is a standard serial version of code.
 
     [yssong@colostate.edu@shas0150 serial]$ ml R
     [yssong@colostate.edu@shas0150 serial]$ Rscript pi_serial.R 
