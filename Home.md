@@ -29,15 +29,12 @@ Here is a simple R benchmark to compare two system. (add later)
 
 2. Set .bash_profile (option)
 * Set R library Path
-* Set 
-* Here is a sample .bash_profile file. (add later)
-
-
-
-
+* Set a shortcut to your project folder
+* [Here](Parallel_R_Summit/Setting/.bash_profile) is a sample .bash_profile file. 
 
 ## Run R in Parallel
 
+* [[Here|Pi_calc]] is an example to compare running time of serial, parallel, and pbdMPI versions of code.
 
 ## Reference
 
