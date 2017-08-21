@@ -14,7 +14,7 @@ or run
 
 ## Serial Run
 
-[Here](../blob/master/example/pi/pi_serial.R) is a standard serial version of code.
+[Here](../blob/master/example/pi/pi_serial.R) is the code.
 
     [yssong@colostate.edu@shas0150 serial]$ ml R
     [yssong@colostate.edu@shas0150 serial]$ Rscript pi_serial.R 
@@ -24,6 +24,8 @@ or run
 
 ## Parallel Run
 
+[Here](../blob/master/example/pi/pi_parallel.R) is the parallel version of code.
+
     [yssong@colostate.edu@shas0150 parallel]$ Rscript pi_parallel.R 
     running parallel version with n.pts =  1e+07  and ncores =  10  ( 1e+06  pts per core) 
     pi estimate =  3.14163 
@@ -31,6 +33,8 @@ or run
     total time =  2.662582 
 
 ## pbdMPI
+
+[Here](../blob/master/example/pi/pi_mw_pbdSapply.R) is the pbdMPI version of code.
 
 We first need to load openmpi module
 
