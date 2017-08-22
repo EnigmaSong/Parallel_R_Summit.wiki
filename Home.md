@@ -1,9 +1,10 @@
 This is the summary page for people in CSU Statistics how to do parallel R computing on Summit.
 
-
 ## What is Summit?
 
-The Summit High-Performance Computing (HPC) system was established under NSF MRI Award #1532235 to both CSU and CU.
+The Summit High-Performance Computing (HPC) system was established under NSF MRI Award #1532235 to both CSU and CU. 
+
+> Summit is a heterogeneous supercomputing cluster based primarily on the Intel Xeon "Haswell" CPU, with additional NVidia Tesla K80 and high-memory nodes and, in the future, an Intel Xeon Phi "knights landing" MIC component. It replaces Janus as Research Computing's flagship computational resource. All nodes sit on a first-generation Intel Omni-Path Architecture interconnect which also provides access to an IBM GPFS Parallel scratch file system. - [CU research Computing](https://www.rc.colorado.edu/resources/compute/summit)
 
 ### Comparison to CSU Cray
 
@@ -32,9 +33,25 @@ Here is a simple R benchmark to compare two system. (add later)
 * Set a shortcut to your project folder
 * [Here](Parallel_R_Summit/Setting/.bash_profile) is a sample .bash_profile file. 
 
+3. Install Core packages.
+* We can install R packages via CRAN or their source link. It is a great advantage of using Summit since CSU Cray cannot download R packages from CRAN or specific url.
+
+    wget **URL**
+
+
+pbdMPI is another 
+
+or download [installpbdMPI.sh](../Parallel_R_Summit/Setting/installpbdMPI.sh), and run it.
+
+    bash installpbdMPI.sh
+
+
 ## Run R in Parallel
 
-* [[Here|Pi_calc]] is an example to compare running time of serial, parallel, and pbdMPI versions of code.
+We introduce a few example to compare running time of serial, parallel, and pbdMPI versions of code.
+
+* [[Pi_calc]]: Pi calculation via Monte Carlo simulations. Use Slurm's interactive session job(sinteractive).
+* [[Hello_Rmpi]]: the classic "Hello World" example with Rmpi
 
 ## Reference
 
