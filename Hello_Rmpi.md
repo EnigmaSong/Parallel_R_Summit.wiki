@@ -1,8 +1,8 @@
-Here is a very simple Rmpi example to print "Hello World"
+Here is a very simple Rmpi example to print "Hello World."
 
 ## Run
 
-On the scompile node, submit a batch file onto the job queue first. Batch file is [here](../blob/master/example/hello_world/Hello.batch)
+On the scompile node, submit a batch file onto the job queue first. Batch file is [here](../blob/master/example/hello_world/Hello.batch).
 
     sbatch hello.batch
 
