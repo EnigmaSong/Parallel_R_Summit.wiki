@@ -72,11 +72,11 @@ We first need to load openmpi module
 
 Feel the power of parallel computing, and how powerful MPI is.
 
-| Type | Running Time (Sec) |
-|------|-------------:|
-| Serial | 9.76   |
-| Parallel | 2.66  |
-| pbdMPI | 0.53  |
+| Type | Summit (Sec) | CSU Cray (Sec) |
+|------|-------------:|-------------:|
+| Serial | 9.76   | 25.21 |
+| Parallel | 2.66  | 13.27 |
+| pbdMPI | 0.53  | |
 
 ## Reference
 1. Parallel R - Thomas Hauser, RMACC 2017 HPC symposium, Boulder, CO.
