@@ -72,12 +72,12 @@ We first need to load openmpi module
 
 Feel the power of parallel computing, and how powerful MPI is.
 
-| Type | Summit (Sec) | CSU Cray (Sec) |
-|------|-------------:|-------------:|
-| Serial | 9.76   | 25.21 |
-| Parallel | 2.66  | 13.27 |
-| pbdMPI | 0.53  | - |
-| Rmpi w/ SNOW | 0.54 | 1.61|
+| Type | Summit (Sec) | CSU Cray (Sec) | 2013 Macbook Pro|
+|------|-------------:|-------------:|---------:|
+| Serial | 9.76   | 25.21 | 12.7 | 
+| Parallel | 2.66  | 13.27 | 9.55 (4 cores) |
+| pbdMPI | 0.53  | - | - |
+| Rmpi w/ SNOW | 0.54 | 1.61| - |
 
 ## Reference
 1. Parallel R - Thomas Hauser, RMACC 2017 HPC symposium, Boulder, CO.
