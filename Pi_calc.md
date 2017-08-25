@@ -68,6 +68,10 @@ We first need to load openmpi module
     Pi approximation =  3.141956 n  relative error =  0.0001155294 
     total time =  0.5287371 
 
+## Rmpi & SNOW
+
+
+
 ## Summary
 
 Feel the power of parallel computing, and how powerful MPI is.
