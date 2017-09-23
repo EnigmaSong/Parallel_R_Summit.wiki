@@ -42,10 +42,10 @@ See [[Package Installation]] for more about package installation.
 
 ## Examples: Run R in Parallel 
 
-We introduce a few example to compare running time of serial, parallel, and pbdMPI versions of code.
+We introduce a few example to compare running time of serial, parallel, pbdMPI and Rmpi versions of code.
 
-* [[Pi_calc|EX: Pi_calc]]: Pi calculation via Monte Carlo simulations. Use Slurm's interactive session job(sinteractive).
-* [[Hello_Rmpi|EX: Hello_Rmpi]]: the classic "Hello World" example with Rmpi
+* [[Pi_calc|EX: Pi_calc]]: Pi calculation via Monte Carlo simulations. Use Slurm's interactive session job(sinteractive) and batch.
+* [[Hello_Rmpi|EX: Hello_Rmpi]]: the classic "Hello World" example with Rmpi.
 
 ## Reference
 
