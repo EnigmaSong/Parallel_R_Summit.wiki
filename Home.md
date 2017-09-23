@@ -38,20 +38,14 @@ Here is a simple R benchmark to compare two system. (add later)
 
     wget **URL**
 
+See [[]] for more about package installation.
 
-pbdMPI is another 
-
-or download [installpbdMPI.sh](../Parallel_R_Summit/Setting/installpbdMPI.sh), and run it.
-
-    bash installpbdMPI.sh
-
-
-## Run R in Parallel
+## Examples: Run R in Parallel 
 
 We introduce a few example to compare running time of serial, parallel, and pbdMPI versions of code.
 
-* [[Pi_calc]]: Pi calculation via Monte Carlo simulations. Use Slurm's interactive session job(sinteractive).
-* [[Hello_Rmpi]]: the classic "Hello World" example with Rmpi
+* [[Pi_calc|EX: Pi_calc]]: Pi calculation via Monte Carlo simulations. Use Slurm's interactive session job(sinteractive).
+* [[Hello_Rmpi|EX: Hello_Rmpi]]: the classic "Hello World" example with Rmpi
 
 ## Reference
 
