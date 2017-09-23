@@ -38,7 +38,7 @@ Here is a simple R benchmark to compare two system. (add later)
 
     wget **URL**
 
-See [[]] for more about package installation.
+See [[Package Installation]] for more about package installation.
 
 ## Examples: Run R in Parallel 
 
