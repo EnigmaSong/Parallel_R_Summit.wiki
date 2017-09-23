@@ -1,6 +1,6 @@
 ## To people who know CSU Cray
 
-Summit is much easier to install R and new packages than CSU Cray. Here are the reasons:
+Summit is much easier to install R and new packages than CSU Cray. Here are some reason:
 
 1. R is installed on Summit already. (Ver 3.3.0 / Last Check: Sep/22/2017)
 2. It can access CRAN repository directly,
@@ -31,3 +31,9 @@ The [glmnet](https://cran.r-project.org/web/packages/glmnet/index.html) is one o
 > ERROR: configuration failed for package ‘glmnet’ \
 
 To fix this, let R know you want to use gfortran compiler. Loading gcc library is not the solution. Instead, you need to follow [this instruction](https://stackoverflow.com/questions/29692924/how-to-pass-compiler-option-to-r-source-package-install). 
+
+It says you need to make a file called .R/Makevars including a following line:
+
+> FC=gfortran
+
+then, you can install it successfully!
