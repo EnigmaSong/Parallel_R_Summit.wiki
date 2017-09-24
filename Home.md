@@ -13,8 +13,11 @@ The Summit High-Performance Computing (HPC) system was established under NSF MRI
 |Year| 2011 | 2017 | 
 |Nodes| 4 interactive | 380 "Haswell" | 
 |     | 80 batch | 10 GPU          |
-|     | (56 for CSU) | 5 "Hi-mem" 
+|     |  | 5 "Hi-mem" 
 |     |  | etc.  |
+|     | 56 batch nodes for CSU | 0.9*0.25= 22.5% of nodes for CSU      |
+|     | 8 batch nodes shared by CSU and Woodward | 0.9*0.75= 67.5% of nodes for CU      |
+|     | 16 batch nodes for Woodward | 10% of nodes for RMACC    |
 | CPU nodes | batch | "Haswell" |
 | Cores | 32/node | 24/node |
 | RAM |32 GB/node | 128 GB/node |
