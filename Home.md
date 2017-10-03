@@ -49,7 +49,7 @@ We introduce a few example to compare running time of serial, parallel, pbdMPI a
 
 * [[Pi_calc|EX: Pi_calc]]: Pi calculation via Monte Carlo simulations. Use Slurm's interactive session job(sinteractive) and batch.
 * [[Hello_Rmpi|EX: Hello_Rmpi]]: the classic "Hello World" example with Rmpi.
-* [[SN_power|EX: SN Power]]: Power computation for testing on skew normal distribution. (From SOARS TALK in FALL 2015 by Josh Hewitt)
+* [[SN_power|EX: SN Power]]: Power computation for testing on skew normal distribution. (From SOARS talk in 2015 Fall by Josh Hewitt)
 
 ## Reference
 
