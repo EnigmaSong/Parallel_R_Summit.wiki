@@ -11,6 +11,7 @@ The Summit High-Performance Computing (HPC) system was established under NSF MRI
 |Items| CSU Cray | Summit |
 |:-----|----------|--------|
 |Year| 2011 | 2017 | 
+|Performance| 25TFlop/s (peak) | 400TFlop/s (peak)
 |Nodes| 4 interactive | 380 "Haswell" | 
 |     | 80 batch | 10 GPU          |
 |     |  | 5 "Hi-mem" 
