@@ -11,6 +11,19 @@ CU's research computing group has many [computing systems](https://www.rc.colora
     module load slurm/summit
     sshare -l -U $USER
 
+If you want to check your remain Service Units (SU), use sreport as follows:
+
+    [yssong@colostate.edu@shas0137 projects]$ sreport -t hours cluster AccountUtilizationByUser start=2017-01-01 Users=$USER
+    --------------------------------------------------------------------------------
+    Cluster/Account/User Utilization 2017-01-01T00:00:00 - 2017-10-29T23:59:59 (26089200 secs)
+    Use reported in TRES Hours
+    --------------------------------------------------------------------------------
+      Cluster         Account     Login     Proper Name      Used   Energy 
+    --------- --------------- --------- --------------- --------- -------- 
+       summit     csu-general yssong@c+  Youngseok Song     45036        0 
+
+gives you 
+
 ## What the output means
 
 While there is a lot of output, only some of it is is immediately useful.  The following descriptions are from the sshare [man page](https://slurm.schedmd.com/sshare.html):
