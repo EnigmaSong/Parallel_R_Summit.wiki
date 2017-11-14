@@ -10,7 +10,7 @@ Why don't you switch to Summit? Let's try it!
 
 ## Library Path
 
-HPC staffs recommend to use your project directory for your custom programs or libraries. In the following example, we will set the R library path under project directory. Open .bash_profile and add
+HPC staffs recommend to use project directory for custom programs or libraries. In the following example, we will set the R library path under project directory. Open .bash_profile and add
 
 > export R_LIBS="/projects/$USER/R/library"
 
