@@ -79,7 +79,7 @@ Feel the power of parallel computing, and how powerful MPI is.
 | Type | Summit (Sec) | CSU Cray (Sec) | 2013 Macbook Pro|
 |------|-------------:|-------------:|---------:|
 | Serial | 9.76   | 25.21 | 12.7 | 
-| Parallel | 2.66  | 13.27 | 9.55 (4 cores) |
+| Parallel | 2.66  | 13.27 | 9.55 (4 Threads) |
 | pbdMPI | 0.53  | - | - |
 | Rmpi w/ SNOW | 0.54 | 1.61| - |
 
