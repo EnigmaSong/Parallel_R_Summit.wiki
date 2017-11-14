@@ -8,6 +8,8 @@ Summit is much easier to install R and new packages than CSU Cray. Here are some
 
 Why don't you switch to Summit? Let's try it!
 
+## Library Path
+
 ## Installing in Interactive Console
 
 ## Installing from Source.
@@ -15,6 +17,31 @@ Why don't you switch to Summit? Let's try it!
 ## Installing Packages in other repositories
 
 ## Trouble Shooting
+
+### Rmpi
+The [Rmpi](https://cran.r-project.org/web/packages/Rmpi/index.html) has been the de facto standard for R parallel computing. Installation by Source is required on HPC, and need to specify the path of mpi library.
+
+First, you need to download the source file of Rmpi. To download Rmpi ver 0.6.6:
+
+> wget https://cran.r-project.org/src/contrib/Rmpi_0.6-6.tar.gz
+
+Following that, run
+
+> R CMD INSTALL Rmpi_0.6-6.tar.gz --configure-args=" \
+  --with-mpi-type=OPENMPI \
+  --with-mpi-include=$CURC_OPENMPI_INC \
+  --with-mpi-libpath=$CURC_OPENMPI_LIB" \
+  --library=$R_LIBS --no-test-load
+
+You can download and run the following batch file to install Rmpi
+
+> wget https://raw.githubusercontent.com/EnigmaSong/Parallel_R_Summit/master/Setting/installRmpi.sh \
+> source installRmpi.sh
+
+Note that Rmpi use openmpi module, so you have to do the followings to run your code:
+
+> ml gcc \
+> ml openmpi/2.0.1
 
 ### glmnet 
 
