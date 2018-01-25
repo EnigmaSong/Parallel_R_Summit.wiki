@@ -65,6 +65,7 @@ To fix this, let R know you want to use gfortran compiler. Loading gcc library i
 
 It says you need to make a file called .R/Makevars including a following line:
 
-> FC=gfortran
+> FC=ifort
+> FCFLAGS=-fPIC
 
 then, you can install it successfully!
