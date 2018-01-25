@@ -49,7 +49,7 @@ Note that Rmpi use openmpi module, so you have to do the followings to run your 
 
 ### glmnet 
 
-The [glmnet](https://cran.r-project.org/web/packages/glmnet/index.html) is one of the most popular package for fitting the entire lasso or elastic-net regularization path for linear regression. It uses gfortran compiler in its installation process. If you just try to install it, you may see the following error message:
+The [glmnet](https://cran.r-project.org/web/packages/glmnet/index.html) is one of the most popular package for fitting the entire lasso or elastic-net regularization path for linear regression. You have to specify fortran compiler in its installation process. If you just try to install it, you may see the following error message:
 
 > * installing *source* package ‘glmnet’ ... \
 > ** package ‘glmnet’ successfully unpacked and MD5 sums checked \
